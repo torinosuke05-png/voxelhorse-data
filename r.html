@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ワールドで見るリンク</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:40em;margin:2em auto;padding:0 1em}code{word-break:break-all}</style>
+<h1>ワールドで見るリンク</h1>
+<p>このページのアドレス（URL）をそのままコピーして、VRChat のワールド「ボクセルホース」の「アプリのリンクを貼る」欄に貼ってください。レースの中身はこのアドレスの中に入っています。サーバーには何も送っていません。</p>
+<pre id="o">読み込み中…</pre>
+<script>
+(function(){var m=/[?&]d=([^&#]*)/.exec(location.search);var o=document.getElementById('o');
+if(!m){o.textContent='リンクが空です';return}
+try{var t=decodeURIComponent(m[1]);if(t.indexOf('VHR1\t')!==0)throw 0;var L=t.split('\n'),h=L[0].split('\t');
+var pl=L.slice(1).filter(function(l){return l.charAt(0)==='1'}).map(function(l){return l.split('\t')[4]||'(名前なし)'});
+o.textContent='コース: '+h[2]+'\n頭数: '+(L.length-1)+'（プレイヤーの馬 '+pl.length+'）\n出走馬: '+pl.join(' / ')}
+catch(e){o.textContent='リンクの形が正しくありません'}})();
+</script>
