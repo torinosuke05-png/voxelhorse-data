@@ -1,5 +1,4 @@
-VHL1	sched	8eff9bd637465e3f	53
-W	1796536800000	w49-sanou-d1-R11	冬芽賞	G3	sanou_t2000i
+VHL1	sched	a37332b6c0b46e1e	53
 W	1797141600000	w50-sakurazaka-d2-R11	明星ステークス	G1	sakurazaka_t1600o
 W	1797746400000	w51-sanou-d2-R11	歳末グランプリ	G1	sanou_t2500i
 W	1798351200000	w52-sanou-d2-R11	大志賞	G1	sanou_t2000i
@@ -52,3 +51,4 @@ W	1826172000000	w46-tonkyo-d1-R11	晩秋ダートマイル	G3	tonkyo_d1600
 W	1826776800000	w47-tonkyo-d2-R11	トンキョー国際カップ	G1	tonkyo_t2400
 W	1827381600000	w48-heian-d2-R11	霜降ダート王杯	G1	heian_d1800
 W	1827986400000	w49-sanou-d1-R11	冬芽賞	G3	sanou_t2000i
+W	1828591200000	w50-sanou-d1-R11	水仙賞	G3	sanou_t1600o
