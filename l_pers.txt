@@ -1,3 +1,2 @@
-VHL1	pers	dea4dcb74b573539	2
-P	p-4loagqr4x5	ワニワニカップ第二弾(もう一回だけ走ってくれサルコルクス）	sakurazaka_t2000i	good	G1	1	1796650200000	1796648400000	1	18	1	0	0	0
-P	p-rgkbrj7tzm	勝利へのロードは止めれないカップ~パクパクッチョ引退レース~	heian_t3200o	heavy	G1	1	1796655600000	1796653800000	4	12	1	0	0	0
+VHL1	pers	04bf4ea1aff17801	1
+P	p-0dn8midhpj	トントンカップ	tonkyo_t1400	heavy	G2	1	1796743800000	1796742000000	3	14	1	0	0	0
