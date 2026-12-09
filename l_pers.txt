@@ -1,2 +1,2 @@
-VHL1	pers	04bf4ea1aff17801	1
-P	p-0dn8midhpj	トントンカップ	tonkyo_t1400	heavy	G2	1	1796743800000	1796742000000	3	14	1	0	0	0
+VHL1	pers	1068f4caa12f5177	1
+P	p-xmqbitsd6w	冬眠前・血の晩餐会ダービー	tonkyo_t2400	heavy	G1	0	0	1796917167497	1	18	1	0	0	0
