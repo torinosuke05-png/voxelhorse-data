@@ -1,2 +1,3 @@
-VHL1	pers	341f08faa908a7d6	1
-P	p-ihkv2ursgu	北極星のように輝きたいで賞	sanou_t2200o	good	G1	1	1797163200000	1797161400000	3	16	1	0	0	0
+VHL1	pers	78ffcaf2ea0bfbc6	2
+P	p-9bhfhhyxae	シルバーパレスカップ	tonkyo_t2500	good	G1	1	1797211800000	1797210000000	3	18	1	0	0	0
+P	p-ihkv2ursgu	北極星のように輝きたいで賞	sanou_t2200o	good	G1	1	1797163200000	1797161400000	4	16	1	0	0	0
