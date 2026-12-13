@@ -1,3 +1,3 @@
-VHL1	pers	78ffcaf2ea0bfbc6	2
+VHL1	pers	aa96c6e842bfd0c9	2
+P	p-w0qw40n856	ベアダッシュスプリント	sakurazaka_t1200i	good	G1	1	1797249600000	1797247800000	3	12	1	0	0	0
 P	p-9bhfhhyxae	シルバーパレスカップ	tonkyo_t2500	good	G1	1	1797211800000	1797210000000	3	18	1	0	0	0
-P	p-ihkv2ursgu	北極星のように輝きたいで賞	sanou_t2200o	good	G1	1	1797163200000	1797161400000	4	16	1	0	0	0
