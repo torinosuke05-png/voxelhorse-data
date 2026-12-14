@@ -1,3 +1,2 @@
-VHL1	pers	aa96c6e842bfd0c9	2
-P	p-w0qw40n856	ベアダッシュスプリント	sakurazaka_t1200i	good	G1	1	1797249600000	1797247800000	3	12	1	0	0	0
-P	p-9bhfhhyxae	シルバーパレスカップ	tonkyo_t2500	good	G1	1	1797211800000	1797210000000	3	18	1	0	0	0
+VHL1	pers	e0f7ddef2feaa7b3	1
+P	p-joz39urtxw	勝鬨ステークス~2着はもうやだ！勝鬨をあげろ！～	tonkyo_t1800	yielding	G1	1	1797332400000	1797330600000	2	18	1	0	0	0
