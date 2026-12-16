@@ -1,4 +1,4 @@
-VHL1	sched	759cd0c408f9167c	53
+VHL1	sched	a303927372573bbf	53
 W	1797746400000	w51-sanou-d2-R11	歳末グランプリ	G1	sanou_t2500i
 W	1798351200000	w52-sanou-d2-R11	大志賞	G1	sanou_t2000i
 W	1798956000000	w01-heian-d1-R11	初茜賞	G3	heian_t1600o
@@ -6,7 +6,7 @@ W	1799560800000	w02-heian-d2-R11	梅ヶ枝記念	G2	heian_t2400o
 W	1800165600000	w03-sanou-d2-R11	初春大賞典	G2	sanou_t2200o
 W	1800770400000	w04-heian-d1-R11	朱雀ステークス	G3	heian_t1200i
 W	1801375200000	w05-heian-d1-R11	雪晴れダートステークス	G3	heian_d1400
-W	1801980000000	w06-tonkyo-d1-R11	寒梅ステークス	G3	tonkyo_d1400
+W	1801980000000	w06-heian-d2-R11	洛中記念	G2	heian_t2200o
 W	1802584800000	w07-tonkyo-d2-R11	寒月ダートマイル	G1	tonkyo_d1600
 W	1803189600000	w08-heian-d2-R11	雪割草賞	G2	heian_t1800o
 W	1803794400000	w09-sanou-d2-R11	雛祭賞	G2	sanou_t2000i
