@@ -1,2 +1,1 @@
-VHL1	pers	6303fee01e685183	1
-P	p-e01mabocu4	馬力の強い馬	sanou_t4000o	good	G3	1	1797683400000	1797681600000	3	16	1	0	0	0
+VHL1	pers	e3b0c44298fc1c14	0
