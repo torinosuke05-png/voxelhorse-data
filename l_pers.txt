@@ -1,2 +1,1 @@
-VHL1	pers	6871e580602b2d33	1
-P	p-wi1lxtf0wn	3000回愛してるカップ	heian_t3000o	good	G1	1	1797854400000	1797852600000	2	16	1	0	0	0
+VHL1	pers	e3b0c44298fc1c14	0
