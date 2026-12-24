@@ -1,2 +1,1 @@
-VHL1	pers	3da22d8c9ce4111d	1
-P	p-0tbpgid6m3	アーモンドアイに追いつきたいで賞	sanou_t2500i	good	G1	1	1798027200000	1798025400000	2	16	2	0	0	0
+VHL1	pers	e3b0c44298fc1c14	0
