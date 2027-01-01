@@ -1,2 +1,1 @@
-VHL1	pers	c6d45b937c50e867	1
-P	p-wgadpfdap9	除夜の鐘杯	sakurazaka_t2400o	good	G1	0	0	1798718452356	4	12	2	0	0	0
+VHL1	pers	e3b0c44298fc1c14	0
